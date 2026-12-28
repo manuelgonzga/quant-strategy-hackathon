@@ -1,15 +1,10 @@
-# UMA x GSR Hackathon – Crypto trading strategy
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
+# UMA x GSR Hackathon: Crypto trading strategy
 
 Low-frequency quantitative strategy developed for the UMA x GSR hackathon, focused on capital preservation and Sharpe ratio. It uses trend filters and volatility gating to limit drawdown.
 
 The backtesting framework (`exchange/`) comes from the hackathon starter kit; my work is the strategy in `strategy/` and the parameter sweeps.
 
-## Tech stack
-
-Python · Docker · just
+Built with Python, Docker, just.
 
 ## Getting started
 
